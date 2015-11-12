@@ -1,5 +1,3 @@
-Welcome to the m3cfd wiki!
-
-# Resources
+## Resources
 
 * A [[list of CFD solvers|CFDSolvers]].
