@@ -61,3 +61,7 @@ Congratulations.
 ## Responding to the review
 
 If you add more commits to the ``my-new-feature`` branch and ``git push`` them, they'll automatically be added to the pull request. In this way you can add commits which address people's concerns and comments.
+
+## More information:
+
+* [Using pull requests](https://help.github.com/articles/using-pull-requests/) (GitHub documentation)
