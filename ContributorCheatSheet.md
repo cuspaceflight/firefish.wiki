@@ -19,6 +19,8 @@ This will set up a git [remote](https://git-scm.com/book/en/v2/Git-Basics-Workin
 $ git remote add upstream https://github.com/cuspaceflight/m3cfd
 ```
 
+Now go to https://travis-ci.org/, log in with GitHub and enable Travis for your new repo. (Click the "+" next to "My repositories" to begin.) Now whenever you push to your local fork, the test suite will be run.
+
 ## Starting a new feature
 
 ### Make sure your local copy of master is up to date:
