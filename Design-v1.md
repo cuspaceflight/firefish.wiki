@@ -5,7 +5,7 @@
 
 ### Atmospheric Model
 
-Name| 			Units| 		Comments)
+Name| 			Units| 		Comments
 ----|----|----
 AtmosPressure|	Pa|		Ambient pressure at various altitudes (e.g. International standard atmosphere)
 AtmosTemperatre|	K|		Ambient temperature at various altitudes
@@ -13,7 +13,7 @@ AtmosTemperatre|	K|		Ambient temperature at various altitudes
 ### Rocket Information
 
 
-Name| 			Units| 		Comments)
+Name| 			Units| 		Comments
 ----|----|----
 RocketGeometry|	m|		Geometry of the rocket. Will have to consist of multiple STL files as the geometry of the rocket abruptly changes at different points of flight
 RocketMass|	kg|		Mass of each geometrical configuration of the rocket in its unloaded state (i.e. no motors). As the variation of mass with time of eah motor will be provided as an input we can work out the overall mass and moment of inertia
@@ -23,7 +23,7 @@ RocketGeometrySequence| *NA* |		The sequence of the rocket geometries during fli
 ### Motor information
 
 
-Name| 			Units| 		Comments)
+Name| 			Units| 		Comments
 ----|----|----
 ThrustCurve|	N|		Thrust curve of each motor
 MassCurve|	kg|		Mass of motor at a given time after motor ignition
@@ -31,7 +31,7 @@ MotorLoc|	m|		Location of motor's centre of mass in the rocket. As the motor gra
 
 ### Initial conditions
 
-Name| 			Units| 		Comments)
+Name| 			Units| 		Comments
 ----|----|----
 InitialVelocity|	m/s|		Initial velocity vector of the rocket
 InitialASL|	m|		Initial altitude of rocket above sea level
@@ -46,7 +46,7 @@ YoungsModulus|	Pa|		Stiffness of fins
 
 ## Outputs
 
-Name| 			Units| 		Comments)
+Name| 			Units| 		Comments
 ----|----|----
 FlightPath|	m|		Altitude of rocket vs time
 FlightSpeed|		m/s|		Speed of rocket vs time
