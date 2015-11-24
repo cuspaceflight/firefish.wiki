@@ -5,5 +5,6 @@
 
 ## Management
 
+* [[Installing and running test suite|DevGettingStarted]]
 * [[Code and documentation style guide|StyleGuide]]
 * [[Cheatsheet for contributing|ContributorCheatSheet]]
