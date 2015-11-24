@@ -30,7 +30,7 @@ $ sudo apt-get -y install python-dev python3-dev libfreetype6-dev libpng12-dev
 At this point you're almost ready to go. OpenFOAM does not install itself in the usual location for Linux utilities and so one has to run a script each time one logs in. The easiest way to arrange this is to add a line to the ``.bashrc`` configuration file:
 
 ```console
-$ echo "source /opt/openfoam30/etc/bashrc" >>.bashrc
+$ echo "source /opt/openfoam30/etc/bashrc" >>~/.bashrc
 ```
 
 **Close the terminal and re-open.** You can check if OpenFOAM is now activated by running the ``icoFoam`` utility. It will error but hopefully the error will be from the ``icoFoam`` utility and not some variant on "command not found".
