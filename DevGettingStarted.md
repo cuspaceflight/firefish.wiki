@@ -17,7 +17,7 @@ Since this is the same version of Ubuntu as the Travis CI system uses, we can re
 
 ```console
 $ sudo apt-get -y install python python3 python-pip
-$ pip install --user --upgrade tox # make sure tox is installed
+$ pip install --user --upgrade tox # make sure tox is installed. Use --user to avoid messing up any system packages
 $ scripts/travis-install.sh
 ```
 
