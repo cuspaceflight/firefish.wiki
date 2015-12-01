@@ -21,6 +21,8 @@ $ pip install --user --upgrade tox # use --user to avoid messing up any system p
 $ scripts/travis-install.sh
 ```
 
+> Aside: Do *not* install the packaged version of tox, i.e. the ``python-tox`` package. This version is too old for our needs.
+
 You will probably have to enter your password so that changes can be made to the system. Additionally, you'll need to make sure the some development packages are installed to allow things like numpy and matplotlib to be built:
 
 ```console
