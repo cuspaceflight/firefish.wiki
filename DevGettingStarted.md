@@ -18,7 +18,7 @@ Since this is the same version of Ubuntu as the Travis CI system uses, we can re
 ```console
 $ sudo apt-get -y install python python3 python-pip
 $ pip install --user --upgrade tox # use --user to avoid messing up any system packages
-$ scripts/travis-install.sh
+$ provision/travis/install.sh # Good for Ubuntu 14.04 in general
 ```
 
 > Aside: Do *not* install the packaged version of tox, i.e. the ``python-tox`` package. This version is too old for our needs.
