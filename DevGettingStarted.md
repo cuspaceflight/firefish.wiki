@@ -45,4 +45,6 @@ $ pwd # check which directory we're in
 $ ~/.local/bin/tox # need ~/.local since we installed tox via --user above
 ```
 
+> Pro-tip: adding the line ``export PATH="$HOME/.local/bin:$PATH"`` to the ``.bashrc`` file will let you run tox by simply typing ``tox``.
+
 The test suite should run successfully.
