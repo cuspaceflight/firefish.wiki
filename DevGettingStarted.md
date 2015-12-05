@@ -10,7 +10,7 @@ Firstly, clone the repo:
 
 ```console
 $ git clone https://github.com/cuspaceflight/firefish
-$ cd m3cfd
+$ cd firefish
 ```
 
 Since this is the same version of Ubuntu as the Travis CI system uses, we can re-use the install script:
