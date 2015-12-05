@@ -9,14 +9,14 @@ This only needs to be done once. At the top-right of the repo on GitHub, there's
 The easiest way to proceed is to clone a fresh copy of your repository:
 
 ```console
-$ git clone git@github.com:joebloggs/m3cfd.git
+$ git clone git@github.com:joebloggs/firefish.git
 $ cd m3cfd
 ```
 
 This will set up a git [remote](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) called ``origin`` which points to your fork. We'll also add a a remote called ``upstream`` which points to the cuspaceflight fork:
 
 ```console
-$ git remote add upstream https://github.com/cuspaceflight/m3cfd
+$ git remote add upstream https://github.com/cuspaceflight/firefish
 ```
 
 Now go to https://travis-ci.org/, log in with GitHub and enable Travis for your new repo. (Click the "+" next to "My repositories" to begin.) Now whenever you push to your local fork, the test suite will be run.
