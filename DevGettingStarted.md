@@ -9,7 +9,7 @@ This version of Ubuntu Linux matches the version used by Travis to run the test 
 Firstly, clone the repo:
 
 ```console
-$ git clone https://github.com/cuspaceflight/m3cfd
+$ git clone https://github.com/cuspaceflight/firefish
 $ cd m3cfd
 ```
 
@@ -37,11 +37,11 @@ $ echo "source /opt/openfoam30/etc/bashrc" >>~/.bashrc
 
 **Close the terminal and re-open.** You can check if OpenFOAM is now activated by running the ``icoFoam`` utility. It will error but hopefully the error will be from the ``icoFoam`` utility and not some variant on "command not found".
 
-Navigate back to the ``m3cfd`` directory and try running tox:
+Navigate back to the ``firefish`` directory and try running tox:
 
 ```console
 $ pwd # check which directory we're in
-/something/which/ends/with/m3cfd
+/something/which/ends/with/firefish
 $ ~/.local/bin/tox # need ~/.local since we installed tox via --user above
 ```
 
